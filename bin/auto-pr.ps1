@@ -1,6 +1,6 @@
 param(
     # overwrite upstream param
-    [String]$upstream = "moneymonkey11/scoop-apps:main"
+    [String]$upstream = "moneymonkey11/scoop-apps:master"
 )
 
 if (!$env:SCOOP_HOME) { $env:SCOOP_HOME = Convert-Path (scoop prefix scoop) }
