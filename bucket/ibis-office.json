@@ -1,0 +1,44 @@
+{
+    "version": "0.8.13",
+    "description": "Next-gen Office suite built with Rust & GPUI for DOCX, XLSX, and PPTX",
+    "homepage": "https://github.com/ibisjp/ibis-office",
+    "license": "AGPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/ibisjp/ibis-office/releases/download/v0.8.13/ibisOffice-0.8.13-Windows.zip",
+            "hash": "12bf529a50de4365a438a1c76fb055965fd0f875cdf819d827b48a9955ac8b50"
+        },
+        "arm64": {
+            "url": "https://github.com/ibisjp/ibis-office/releases/download/v0.8.13/ibisOffice-0.8.13-Windows-arm64.zip",
+            "hash": "d2426eff55282c83c69e1139483e0ccf524b16994f1b1c5ee4e3044d6d1a1fb2"
+        }
+    },
+    "extract_dir": "ibisOffice",
+    "bin": [
+        "ibisOffice.exe",
+        [
+            "ibisOffice.exe",
+            "ibis-office"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "ibisOffice.exe",
+            "ibisOffice"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/ibisjp/ibis-office/releases/download/v$version/ibisOffice-$version-Windows.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/ibisjp/ibis-office/releases/download/v$version/ibisOffice-$version-Windows-arm64.zip"
+            }
+        },
+        "hash": {
+            "url": "$url.sha256"
+        }
+    }
+}
