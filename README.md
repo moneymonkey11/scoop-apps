@@ -16,3 +16,4 @@ scoop install apps/ibis-office
 - `hatchzip`: In-place archive extractor for ZIP, 7z, RAR, tar and split archives (desktop app and CLI)
 - `ibis-office`: Next-gen Office suite built with Rust & GPUI for DOCX, XLSX, and PPTX
 - `magpie-experimental`: Experimental Magpie fork with DLSS, FSR, XeSS, Frame Generation, DLSSNR, RTX Video, OKLab color grading, HDR & VRR frame sync
+- `mocreak`: One-click tool to automatically download, install, and deploy genuine Windows and Office
