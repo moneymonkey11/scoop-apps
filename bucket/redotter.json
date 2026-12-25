@@ -1,0 +1,50 @@
+{
+    "version": "2.3.7",
+    "description": "RedOtter (formerly OptiScalerNR / dlss-5-amd-project) - AMD Radeon graphics toolbox for OptiScaler, DLSSNR-AMD, OtterRR, OpenSR, CameraFilters and RedRT",
+    "homepage": "https://github.com/TheAutomatic/dlss-5-amd-project",
+    "license": {
+        "identifier": "PolyForm-Noncommercial-1.0.0",
+        "url": "https://github.com/TheAutomatic/dlss-5-amd-project/blob/v2.0/LICENSE"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/TheAutomatic/dlss-5-amd-project/releases/download/v2.3.7/RedOtter-Windows-2.3.7.zip",
+            "hash": "0505675ddb4db8cbc4f3aa6d38ec2d098d98b4af965bfcf19f34ef07dcbc19c7"
+        }
+    },
+    "bin": "RedOtter.exe",
+    "shortcuts": [
+        [
+            "RedOtter.exe",
+            "RedOtter"
+        ]
+    ],
+    "post_install": [
+        "foreach ($rel in @('nvngx_dlssnr.dll', 'nvngx_dlssd.dll', 'OtterRR\\nvngx_dlssd.dll', 'opensr-amd\\nvngx_dlss.dll', 'dlssnr-amd\\CC_SMALL_FP8.bin', 'dlssnr-amd\\CC_SILVER_AARDWOLD.bin')) {",
+        "    $src = Join-Path $persist_dir $rel",
+        "    if (Test-Path $src) {",
+        "        $dst = Join-Path $dir $rel",
+        "        New-Item -ItemType Directory -Force -Path (Split-Path $dst -Parent) | Out-Null",
+        "        Copy-Item $src $dst -Force",
+        "    }",
+        "}"
+    ],
+    "pre_uninstall": [
+        "foreach ($rel in @('nvngx_dlssnr.dll', 'nvngx_dlssd.dll', 'OtterRR\\nvngx_dlssd.dll', 'opensr-amd\\nvngx_dlss.dll', 'dlssnr-amd\\CC_SMALL_FP8.bin', 'dlssnr-amd\\CC_SILVER_AARDWOLD.bin')) {",
+        "    $src = Join-Path $dir $rel",
+        "    if (Test-Path $src) {",
+        "        $dst = Join-Path $persist_dir $rel",
+        "        New-Item -ItemType Directory -Force -Path (Split-Path $dst -Parent) | Out-Null",
+        "        Copy-Item $src $dst -Force",
+        "    }",
+        "}"
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/TheAutomatic/dlss-5-amd-project/releases/download/v$version/RedOtter-Windows-$version.zip"
+            }
+        }
+    }
+}
