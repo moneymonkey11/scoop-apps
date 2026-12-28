@@ -1,5 +1,5 @@
 {
-    "version": "2.4.0",
+    "version": "2.4.2",
     "description": "RedOtter (formerly OptiScalerNR / dlss-5-amd-project) - AMD Radeon graphics toolbox for OptiScaler, DLSSNR-AMD, OtterRR, OpenSR, CameraFilters and RedRT",
     "homepage": "https://github.com/TheAutomatic/dlss-5-amd-project",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/TheAutomatic/dlss-5-amd-project/releases/download/v2.4.0/RedOtter-Windows-2.4.0.zip",
-            "hash": "e60a24cb2aca7c6245bced51affd30156ce629dd29fe929adb27abb99b7afe9c"
+            "url": "https://github.com/TheAutomatic/dlss-5-amd-project/releases/download/v2.4.2/RedOtter-Windows-2.4.2.zip",
+            "hash": "83b2abbfd5b1017938b5d0c11b471fb5399f7fbc0b74f869de8e2a9010fd880c"
         }
     },
     "bin": "RedOtter.exe",
