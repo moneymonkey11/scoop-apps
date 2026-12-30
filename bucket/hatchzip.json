@@ -1,12 +1,12 @@
 {
-    "version": "0.2.0",
+    "version": "0.2.1",
     "description": "In-place archive extractor for ZIP, 7z, RAR, tar and split archives (desktop app and CLI)",
     "homepage": "https://hatchzip.dev",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/xevrion/hatchzip/releases/download/v0.2.0/HatchZip-x64-portable.zip",
-            "hash": "103567df39a3e720a40262eb59f6b097c705ec4021cb944b54c8b122ae9f88e1"
+            "url": "https://github.com/xevrion/hatchzip/releases/download/v0.2.1/HatchZip-x64-portable.zip",
+            "hash": "03d92fba872adef0d450674fc1301c25d091f40cbe340029475eba73232e8f39"
         }
     },
     "bin": [
